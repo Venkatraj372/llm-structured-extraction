@@ -1,0 +1,219 @@
+{
+  "model": "qwen2.5:3b",
+  "sets": {
+    "generated": {
+      "rules (regex)": {
+        "n": 50,
+        "all_fields_correct": 1.0,
+        "field_accuracy": 1.0,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 1.0,
+          "incident_type": 1.0,
+          "incident_city": 1.0,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/49",
+        "retries": 0,
+        "avg_seconds": 0.0
+      },
+      "LLM, prompt only": {
+        "n": 50,
+        "all_fields_correct": 0.82,
+        "field_accuracy": 0.98,
+        "by_field": {
+          "claimant_name": 0.98,
+          "policy_number": 1.0,
+          "claim_number": 0.98,
+          "incident_date": 0.86,
+          "incident_type": 1.0,
+          "incident_city": 1.0,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/49",
+        "retries": 0,
+        "avg_seconds": 4.56
+      },
+      "LLM + JSON schema": {
+        "n": 50,
+        "all_fields_correct": 0.86,
+        "field_accuracy": 0.982,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 0.86,
+          "incident_type": 1.0,
+          "incident_city": 0.98,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/49",
+        "retries": 0,
+        "avg_seconds": 13.36
+      },
+      "LLM + schema + validation/retry": {
+        "n": 50,
+        "all_fields_correct": 0.86,
+        "field_accuracy": 0.982,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 0.98,
+          "incident_date": 0.88,
+          "incident_type": 1.0,
+          "incident_city": 0.98,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/49",
+        "retries": 0,
+        "avg_seconds": 16.98
+      },
+      "hybrid: rules for ids + validated LLM": {
+        "n": 50,
+        "all_fields_correct": 0.88,
+        "field_accuracy": 0.984,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 0.88,
+          "incident_type": 1.0,
+          "incident_city": 0.98,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/49",
+        "retries": 0,
+        "avg_seconds": 16.98
+      }
+    },
+    "handwritten": {
+      "rules (regex)": {
+        "n": 12,
+        "all_fields_correct": 0.083,
+        "field_accuracy": 0.704,
+        "by_field": {
+          "claimant_name": 0.25,
+          "policy_number": 0.917,
+          "claim_number": 1.0,
+          "incident_date": 0.5,
+          "incident_type": 0.917,
+          "incident_city": 0.75,
+          "claim_amount": 0.167,
+          "vehicle_number": 0.917,
+          "phone": 0.917
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/15",
+        "retries": 0,
+        "avg_seconds": 0.0
+      },
+      "LLM, prompt only": {
+        "n": 12,
+        "all_fields_correct": 0.583,
+        "field_accuracy": 0.954,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 0.75,
+          "incident_type": 1.0,
+          "incident_city": 0.833,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/15",
+        "retries": 0,
+        "avg_seconds": 4.05
+      },
+      "LLM + JSON schema": {
+        "n": 12,
+        "all_fields_correct": 0.667,
+        "field_accuracy": 0.963,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 0.833,
+          "incident_type": 1.0,
+          "incident_city": 0.833,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/15",
+        "retries": 0,
+        "avg_seconds": 4.01
+      },
+      "LLM + schema + validation/retry": {
+        "n": 12,
+        "all_fields_correct": 0.75,
+        "field_accuracy": 0.972,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 0.917,
+          "incident_type": 1.0,
+          "incident_city": 0.833,
+          "claim_amount": 1.0,
+          "vehicle_number": 1.0,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/15",
+        "retries": 0,
+        "avg_seconds": 3.93
+      },
+      "hybrid: rules for ids + validated LLM": {
+        "n": 12,
+        "all_fields_correct": 0.667,
+        "field_accuracy": 0.963,
+        "by_field": {
+          "claimant_name": 1.0,
+          "policy_number": 1.0,
+          "claim_number": 1.0,
+          "incident_date": 0.917,
+          "incident_type": 1.0,
+          "incident_city": 0.833,
+          "claim_amount": 1.0,
+          "vehicle_number": 0.917,
+          "phone": 1.0
+        },
+        "valid_json": 1.0,
+        "passes_validation": 1.0,
+        "invented_value_for_missing_field": "0/15",
+        "retries": 0,
+        "avg_seconds": 3.93
+      }
+    }
+  }
+}

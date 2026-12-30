@@ -1,0 +1,13 @@
+From: helpdesk@demosure.example
+Date: 09 Dec 2026
+Subject: Fwd: car damage
+
+Forwarding the customer's mail below for claim registration.
+
+---------- Forwarded message ---------
+From: Senthil Kumaran <senthil.k@example.com>
+Sent: Monday, 7 December 2026
+
+Hi, I'm Senthil Kumaran. Somebody scraped my car while it was parked outside a temple in Madurai on the 6th (Sunday). Body shop says the damage comes to around 48,500 rupees. Policy POL-2024-33817, car is TN 59 AZ 7781. Mobile 9443012876.
+
+Senthil
